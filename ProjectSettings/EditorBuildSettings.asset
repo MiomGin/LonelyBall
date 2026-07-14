@@ -5,12 +5,48 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Start.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/Game.unity
-    guid: 3178d1842864ddb409e152bcd1b02999
+    path: Assets/Scenes/MainMenu.unity
+    guid: 446292edf79a51145979c9e9cd50b0af
+  - enabled: 1
+    path: Assets/Scenes/Loading1.unity
+    guid: 9ec71da40ca941e449856aac0773251d
+  - enabled: 1
+    path: Assets/Scenes/DashPre.unity
+    guid: 79f4abd6790df404ebfaa14aea5812c9
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 92e6017f35be25e4eb5bac04bc2b23f4
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: 9c8439e528be25d46a3baa1913f19e8a
+  - enabled: 1
+    path: Assets/Scenes/Loading2.unity
+    guid: c11fa3a418dedec42a121b7de114b6b3
+  - enabled: 1
+    path: Assets/Scenes/Level3.unity
+    guid: d39db87c24db373428d6b89e7a2beb70
+  - enabled: 1
+    path: Assets/Scenes/Loading3.unity
+    guid: 47a152d7344d7a94c96fed9aecc529ed
+  - enabled: 1
+    path: Assets/Scenes/SuperDashPre.unity
+    guid: a3477907b55cf674e94eb38348f8b4fc
+  - enabled: 1
+    path: Assets/Scenes/Level4.unity
+    guid: 3d88b1e5e81b93841a10a363364d1e29
+  - enabled: 1
+    path: Assets/Scenes/AttackPre.unity
+    guid: 8fb04c82dd225114aa531e203b403869
+  - enabled: 1
+    path: Assets/Scenes/Boss.unity
+    guid: 61d23182e7426c647980984d98e85cf5
+  - enabled: 1
+    path: Assets/Scenes/Loading4.unity
+    guid: 4157d9ef5e2b0184a840b9d0bc0a92bb
   m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: df8321824e16c7343b67312fa2f8795c, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  m_UseUCBPForAssetBundles: 0

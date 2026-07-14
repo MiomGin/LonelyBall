@@ -1,0 +1,2 @@
+Assets/Game/Audio/Square.wav filter=lfs diff=lfs merge=lfs -text
+Assets/Game/Fonts/URANUS_PIXEL_11PX[[:space:]]SDF.asset filter=lfs diff=lfs merge=lfs -text

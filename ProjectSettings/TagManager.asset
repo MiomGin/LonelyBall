@@ -3,7 +3,11 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Enemy
+  - Wall
+  - Player2
+  - Player1
   layers:
   - Default
   - TransparentFX
@@ -11,27 +15,27 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - PlayerDefaultLayer
+  - PlayerDashLayer
+  - FromUpCollider
+  - FromDownCollider
+  - FromLeftCollider
+  - FromRightCollider
+  - WallUp
+  - WallDown
+  - WallLeft
+  - WallRight
+  - FromUpTrigger
+  - FromDownTrigger
+  - FromLeftTrigger
+  - FromRightTrigger
+  - InCollider
+  - InTrigger
+  - Dead
+  - PostProcessing
+  - WallEdge
+  - WallCanThrough
+  - PlayerSuperDashLayer
   - 
   - 
   - 
